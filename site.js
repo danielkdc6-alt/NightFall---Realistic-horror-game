@@ -1,25 +1,29 @@
-// Downloads live in the repository's GitHub Releases: a page on GitHub cannot hold files over 100 MB.
-const meta = document.querySelector('meta[name="github-repo"]').content.trim();
-const host = location.hostname.match(/^([^.]+)\.github\.io$/);
-const folder = location.pathname.split('/')[1];
-const repo = meta || (host ? `${host[1]}/${folder || location.hostname}` : '');
-const ready = document.querySelector('meta[name="downloads-ready"]').content === 'yes';
-if (repo && ready) {
-  for (const a of document.querySelectorAll('[data-file]')) a.href = `https://github.com/${repo}/releases/latest/download/${a.dataset.file}`;
-} else {
-  document.getElementById('nofiles').hidden = false;
-  for (const a of document.querySelectorAll('.card [data-file]')) a.remove();
-  const [first, second] = document.querySelectorAll('.hero [data-file]');
-  first.textContent = 'בקרוב ל־Windows ולאנדרואיד';
-  second.remove();
-}
+// The buttons appear by themselves once a release with the files is published on GitHub.
+const repo = document.querySelector('meta[name="github-repo"]').content.trim();
+const kinds = { windows: /\.exe$/i, android: /\.apk$/i };
+const buttons = [...document.querySelectorAll('[data-get]')];
+const show = (assets) => {
+  let any = false;
+  for (const [kind, name] of Object.entries(kinds)) {
+    const file = assets.find((a) => name.test(a.name) && a.state === 'uploaded');
+    if (!file) continue;
+    any = true;
+    for (const b of buttons) if (b.dataset.get === kind) { b.href = file.browser_download_url; b.hidden = false; }
+  }
+  document.getElementById('soon').hidden = any;
+  document.getElementById('nofiles').hidden = any;
+};
+fetch(`https://api.github.com/repos/${repo}/releases/latest`)
+  .then((r) => (r.ok ? r.json() : { assets: [] }))
+  .then((r) => show(r.assets))
+  .catch(() => {});
 
 // On an Android phone the phone version is the main button.
 if (/Android/i.test(navigator.userAgent)) {
-  for (const a of document.querySelectorAll('[data-file]')) {
-    const mine = a.dataset.file.endsWith('.apk');
-    a.classList.toggle('btn--prominent', mine);
-    a.classList.toggle('btn--tinted', !mine);
+  for (const b of buttons) {
+    const mine = b.dataset.get === 'android';
+    b.classList.toggle('btn--prominent', mine);
+    b.classList.toggle('btn--tinted', !mine);
   }
 }
 
