@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Night Fall: Last Guard</title>
+<meta name="description" content="משחק אימה והישרדות בגוף ראשון. ביום מתחמשים בעיירה, בלילה מחזיקים את המוצב עד הזריחה. ל־Windows ולאנדרואיד.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
+<meta property="og:title" content="Night Fall: Last Guard">
+<meta property="og:description" content="ביום מתחמשים בעיירה. בלילה מחזיקים את המוצב עד הזריחה.">
+<meta property="og:image" content="https://danielkdc6-alt.github.io/NightFall---Realistic-horror-game/img/hero.jpg">
+<!-- "owner/repository" that holds the downloads under Releases. Empty: worked out from the github.io address. -->
+<meta name="github-repo" content="danielkdc6-alt/NightFall---Realistic-horror-game">
+<!-- "yes" once NightFall-Windows.zip and NightFall-Android.apk are attached to a release. -->
+<meta name="downloads-ready" content="no">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="apple-style.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="toolbar glass">
+  <div class="wrap">
+    <a class="brand" href="#top" dir="ltr"><img src="icon.svg" alt="">Night Fall</a>
+    <nav aria-label="ראשי">
+      <a href="#town">העיירה</a>
+      <a href="#night">הלילה</a>
+      <a href="#controls">שליטה</a>
+      <a class="always" href="#download">הורדה</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <h1 dir="ltr">Night Fall:<br>Last Guard</h1>
+    <p class="lead">ביום קונים נשק, מתקנים את הצופר ומדברים עם השכנים. בלילה מחזיקים את המוצב עד הזריחה.</p>
+    <div class="actions">
+      <a class="btn btn--prominent" data-file="NightFall-Windows.zip" href="#download">הורדה ל־Windows</a>
+      <a class="btn btn--tinted" data-file="NightFall-Android.apk" href="#download">הורדה לאנדרואיד</a>
+    </div>
+    <p class="meta">המשחק באנגלית. משחק אימה, לא לילדים קטנים.</p>
+    <img class="shot" src="img/hero.jpg" width="1920" height="1080" alt="הרחוב הראשי של פאלו קריק בלילה, מואר בפנסי רחוב, עם יצורים בערפל">
+  </div>
+</section>
+
+<section id="town" class="alt">
+  <div class="wrap">
+    <h2>עיירה משנות ה־70, עם חנות לכל צרה</h2>
+    <p class="lead">בפאלו קריק כל דלפק מוכר משהו אחר, וכל מוכר נועל כשהצופר נשמע.</p>
+    <ul class="shops">
+      <li><img class="shot" loading="lazy" src="img/guns.jpg" width="1280" height="800" alt="חנות הנשק מבפנים: רובים תלויים על הקיר, דלפק זכוכית וכספת"><h3>הנשקייה של סיילס</h3><p>כל הרובים שעל הקיר, תחמושת ורימונים.</p></li>
+      <li><img class="shot" loading="lazy" src="img/diner.jpg" width="1280" height="800" alt="הדיינר: כיסאות בר אדומים, תיבת נגינה ותפריט על הקיר"><h3>הדיינר של טובה</h3><p>פשטידת דובדבנים לבריאות, קפה לריצות ארוכות.</p></li>
+      <li><img class="shot" loading="lazy" src="img/clinic.jpg" width="1280" height="800" alt="חזית המרפאה עם סוכך פסים וצלב אדום בחלון"><h3>המרפאה של ד״ר איליה</h3><p>תפרים, משככי כאבים וזריקת אדרנלין שמקימה פעם אחת.</p></li>
+      <li><img class="shot" loading="lazy" src="img/tv.jpg" width="1280" height="800" alt="חנות הטלוויזיות עם מקלטים ישנים בחלון הראווה"><h3>הטלוויזיות של גאס</h3><p>גאס יתקן בשבילכם את הצופר ואת הגנרטור, תמורת מטבעות.</p></li>
+      <li><img class="shot" loading="lazy" src="img/records.jpg" width="1280" height="800" alt="חנות התקליטים: טפט צבעוני, כדור מראות ורמקולים"><h3>התקליטים של רוקסי</h3><p>תקליט אחד למזל, ועוד מטבעות על כל יצור.</p></li>
+      <li><img class="shot" loading="lazy" src="img/supply.jpg" width="1280" height="800" alt="חנות הציוד עם מדפים מלאים"><h3>הציוד של מארן</h3><p>גדרות, מלכודות, תחמושת ושדרוגים.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="night">
+  <div class="wrap pair">
+    <div>
+      <h2>הם לא יודעים איפה אתם. הם מקשיבים.</h2>
+      <dl class="facts">
+        <dt>יריות, ריצה ופנס מסגירים אתכם</dt>
+        <dd>הליכה כפופה שקטה, שיחים מסתירים, ועשן שובר קשר עין.</dd>
+        <dt>בלי צופר, אף אחד לא נועל</dt>
+        <dd>אם הוא מקולקל, האנשים עדיין ברחוב כשהלילה מתחיל. תקנו אותו או צלצלו בפעמון.</dd>
+        <dt>חלק מהם באים בשביל השכנים</dt>
+        <dd>הם פורצים לבתים מקדימה ומאחור. מי שלא ניצל לא חוזר.</dd>
+        <dt>בלילות 5, 10 ו־15 מגיע בוס</dt>
+        <dd>והלילה לא נגמר כל עוד הוא חי.</dd>
+      </dl>
+    </div>
+    <img class="shot" loading="lazy" src="img/night.jpg" width="1280" height="900" alt="יצור עומד בערפל לילי מול אלומת הפנס">
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap pair">
+    <img class="shot" loading="lazy" src="img/phone.jpg" width="1600" height="720" alt="המשחק במצב טלפון: כפתורי מגע וגלגל הבקשות של הצוות פתוח במרכז">
+    <div>
+      <h2>לבד, עם VEGA, או עם שלושה חברים</h2>
+      <p class="lead">הבוט VEGA יורה, טוען, קונה לעצמו נשק ואומר כשנגמרת לו התחמושת. פתחו את גלגל הצוות ובקשו כדורים, רימונים או צידנית ריפוי.</p>
+    </div>
+  </div>
+</section>
+
+<section id="controls">
+  <div class="wrap">
+    <h2>שליטה</h2>
+    <div class="segmented" role="group" aria-label="בחירת מכשיר">
+      <button type="button" aria-pressed="true" aria-controls="keys-pc">מחשב</button>
+      <button type="button" aria-pressed="false" aria-controls="keys-phone">טלפון</button>
+    </div>
+    <div id="keys-pc" class="list alt-list">
+      <div class="list-row"><span>הליכה, ריצה, קפיצה וטיפוס</span><span><kbd>W A S D</kbd>, <kbd>Shift</kbd>, <kbd>Space</kbd></span></div>
+      <div class="list-row"><span>ירי, כוונת</span><span>לחצן שמאלי, לחצן ימני</span></div>
+      <div class="list-row"><span>טעינה, החלפת נשק</span><span><kbd>R</kbd>, <kbd>Q</kbd></span></div>
+      <div class="list-row"><span>דיבור, קנייה, תיקון, החייאה</span><span><kbd>E</kbd></span></div>
+      <div class="list-row"><span>בחירת רימון, זריקה</span><span><kbd>4</kbd> עד <kbd>0</kbd>, <kbd>G</kbd></span></div>
+      <div class="list-row"><span>גלגל הצוות</span><span>להחזיק <kbd>Z</kbd></span></div>
+      <div class="list-row"><span>הליכה כפופה, פנס</span><span><kbd>Ctrl</kbd>, <kbd>F</kbd></span></div>
+    </div>
+    <div id="keys-phone" class="list alt-list" hidden>
+      <div class="list-row"><span>הליכה</span><span>אגודל שמאל. דחיפה עד הסוף: ריצה</span></div>
+      <div class="list-row"><span>מבט</span><span>החלקה בצד ימין</span></div>
+      <div class="list-row"><span>ירי</span><span>כפתור גדול מימין, ועוד אחד משמאל</span></div>
+      <div class="list-row"><span>כוונת</span><span>נגיעה מפעילה, נגיעה מכבה</span></div>
+      <div class="list-row"><span>רימון</span><span>FRAG מחליף סוג, THROW זורק</span></div>
+      <div class="list-row"><span>גלגל הצוות</span><span>להחזיק TEAM, להחליק, לעזוב</span></div>
+      <div class="list-row"><span>דיבור, קנייה, תיקון</span><span>USE, מופיע כשיש במה</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="download" class="alt">
+  <div class="wrap">
+    <h2>הורדה</h2>
+    <div class="get">
+      <div class="card">
+        <h3>Windows</h3>
+        <p>Windows 10 ומעלה, 64 ביט. ההורדה שוקלת 125 מגה.</p>
+        <ol>
+          <li>מורידים את הקובץ, לוחצים עליו לחצן ימני ובוחרים <b>חלץ הכל</b>.</li>
+          <li>פותחים את <b dir="ltr">NightFall.exe</b>.</li>
+          <li>אם מופיע חלון כחול של Windows: <b>מידע נוסף</b>, ואז <b>הפעל בכל זאת</b>. הוא מופיע כי המשחק לא חתום בחתימה מסחרית.</li>
+        </ol>
+        <a class="btn btn--prominent" data-file="NightFall-Windows.zip" href="#download">הורדה ל־Windows</a>
+      </div>
+      <div class="card">
+        <h3>אנדרואיד</h3>
+        <p>מומלץ אנדרואיד 10 ומעלה וטלפון חזק יחסית. ההורדה שוקלת 148 מגה.</p>
+        <ol>
+          <li>מורידים את הקובץ בטלפון ופותחים אותו.</li>
+          <li>אם הטלפון שואל, מאשרים <b>התקנה ממקור זה</b> לדפדפן.</li>
+          <li>מחזיקים את הטלפון לרוחב. אם המשחק איטי, משאירים את <b dir="ltr">High quality lighting</b> כבוי.</li>
+        </ol>
+        <a class="btn btn--tinted" data-file="NightFall-Android.apk" href="#download">הורדה לאנדרואיד</a>
+      </div>
+    </div>
+    <p class="note">אין גרסה לאייפון: התקנה של משחקים כאלה דורשת מחשב Mac וחשבון מפתחים בתשלום. כדי לשחק ביחד, כולם צריכים אותה גרסה של המשחק.</p>
+    <p class="note" id="nofiles" hidden>המשחק עדיין לא פורסם להורדה. הכפתורים יופיעו כאן כשהוא ייצא.</p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Night Fall: Last Guard, גרסה 8. נבנה ב־Godot. הקולות סינתטיים (Kokoro).</div></footer>
+<script src="site.js"></script>
+</body>
+</html>
