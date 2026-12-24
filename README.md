@@ -4,6 +4,6 @@ First-person horror survival game. By day you arm yourself in a seventies town; 
 
 **Website:** https://danielkdc6-alt.github.io/NightFall---Realistic-horror-game/
 
-Downloads appear on the website as soon as a release with the Windows installer and the Android APK is published here.
+**Download:** [Windows installer](download/NightFall-Setup.exe) · [Android (ZIP with the APK)](download/NightFall-Android.zip)
 
 This repository holds the website. It is served by GitHub Pages from the root of `main`.
